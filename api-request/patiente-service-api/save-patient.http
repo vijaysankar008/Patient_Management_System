@@ -1,0 +1,12 @@
+### POST Request for New Patient
+POST http://localhost:4000/patient
+Content-Type: application/json
+
+{
+  "name": "Venkat12",
+  "email": "venkat12@example.com",
+  "address": "chennai",
+  "dateOfBirth": "1998-04-01"
+}
+
+###

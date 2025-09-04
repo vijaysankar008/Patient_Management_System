@@ -1,0 +1,11 @@
+### POST Request for New Patient
+PUT http://localhost:4000/patient/1ce8e8eb-411d-4286-9a48-22ee64fed8bb
+Content-Type: application/json
+
+{
+  "name": "Venkateshan",
+  "address": "chennai",
+  "dateOfBirth": "1998-04-01"
+}
+
+###
